@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-forest: #2d4a22;
+    --color-sage: #8a9a83;
+    --color-stone: #f4f1eb;
+    --color-earth: #8c6b4a;
+    --color-accent: #f2a65a;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
